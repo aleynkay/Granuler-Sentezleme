@@ -5,3 +5,5 @@
 *Sürgüleri kullanarak sesi gerçek zamanlı manipüle edin.
 
 *"ANALİZİ GÖSTER" butonu ile sesin spektral verilerini inceleyin.
+
+"SONUCU KAYDET (WAV)" butonu ile oluşan sesi indirin.
